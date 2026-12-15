@@ -18,6 +18,16 @@ At [wemogy](https://wemogy.com), I lead the team integrating AI agents into our 
 
 Before software, I spent six years in emergency medical services and dispatch. I still judge a system by how it behaves at 3 a.m.
 
+### `$ ls ~/ownlabs`
+
+At [OwnLabs](https://ownlabs.dev/), I build open-source Go packages for apps you run on your own infrastructure.
+
+- [sesam](https://github.com/ownlabs-dev/sesam) — Add sign-in and sessions while keeping user accounts in your own database.
+- [ablage](https://github.com/ownlabs-dev/ablage) — Work with SQLite, PostgreSQL and Azure Cosmos DB through typed repositories.
+- [depot](https://github.com/ownlabs-dev/depot) — Use the same file storage API for local folders, S3, SFTP and Azure Blob Storage.
+
+[Explore all OwnLabs repositories →](https://github.com/ownlabs-dev)
+
 ### `$ ls ~/projects`
 
 - [gitsorted](https://github.com/danielgtmn/gitsorted) — Find duplicate or empty GitHub repos and archive them in bulk.
