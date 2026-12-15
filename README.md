@@ -1,57 +1,41 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" width="880"
-       alt="Daniel Gietmann — software engineer in Bonn. TypeScript, Go, Swift, C#. Currently: @danielgtmn/umami-react at 2.2k installs a month, BillBiter and Pombee in build, VAULO at Wemogy as the day job.">
-</picture>
+```console
+daniel@gtmn:~$ whoami
+Daniel Gietmann
+Head of Agentic Development @ wemogy
 
-Before software I spent six years in emergency services, which is where I
-learned that the interesting part of a system is how it behaves at 3am.
+daniel@gtmn:~$ cat stack.txt
+web     TypeScript, React, Next.js
+mobile  Swift, iOS
+backend Go, C#, .NET, PostgreSQL
+infra   Docker, Azure, Hetzner
+```
 
-Client work runs through my company, **[Gietmanic](https://gietmanic.com)**.
-Everything else — side projects, open source, writing — lives at
-**[danielgtmn.com](https://danielgtmn.com)**.
+[Website](https://danielgtmn.com/en) · [Blog](https://danielgtmn.com/en/blog) · [LinkedIn](https://www.linkedin.com/in/danielgietmann) · [Email](mailto:hello@danielgtmn.com)
 
-## Currently
+### `$ cat about.md`
 
-**[VAULO](https://vaulo.com)** at **[Wemogy](https://wemogy.com)** — a digital
-asset management system. A .NET 8 backend of roughly fifty projects behind a
-React frontend, running since 2021. The largest thing I work on, and the one I
-did not build alone.
+At [wemogy](https://wemogy.com), I lead the team integrating AI agents into our daily development work, including on [VAULO](https://vaulo.com), a digital asset management platform. I also build websites and internal tools through [gietmanic](https://gietmanic.com/en) and study Computing & IT at the Open University.
 
-Alongside that, under Gietmanic: iOS apps, and web work for clients who need
-something standard software does not cover.
+Before software, I spent six years in emergency medical services and dispatch. I still judge a system by how it behaves at 3 a.m.
 
-## Published
+### `$ ls ~/projects`
 
-| Package | What it does | Downloads / month |
-|---|---|---|
-| [`@danielgtmn/umami-react`](https://www.npmjs.com/package/@danielgtmn/umami-react) | React bindings for Umami Analytics — hooks, event tracking, zero dependencies | ~2,200 |
-| [`@danielgtmn/react-cookiebot`](https://www.npmjs.com/package/@danielgtmn/react-cookiebot) | Cookiebot consent for React, configured from env | ~20 |
-| [`@danielgtmn/finom-api-client`](https://www.npmjs.com/package/@danielgtmn/finom-api-client) | Typed Node client for the Finom API — invoicing, webhooks, sandbox mode | ~15 |
-| [`@danielgtmn/react-star-rating`](https://www.npmjs.com/package/@danielgtmn/react-star-rating) | Accessible star rating for React — half stars, keyboard, screen readers | ~20 |
+- [gitsorted](https://github.com/danielgtmn/gitsorted) — Find duplicate or empty GitHub repos and archive them in bulk.
+- [domain-mcp](https://github.com/danielgtmn/domain-mcp) — Check domain availability from an MCP client via RDAP and WHOIS.
+- [Hetzner Storage Box Mounter](https://github.com/danielgtmn/hetzner-storage-box-mounter) — Mount remote storage in Finder from the macOS menu bar.
+- [docker-pg-backup](https://github.com/danielgtmn/docker-pg-backup) — Back up PostgreSQL to S3 through a REST API.
+- [localflag](https://github.com/danielgtmn/localflag) — Toggle type-safe feature flags in React with built-in DevTools.
+- [react-umami](https://github.com/danielgtmn/react-umami) — Track events with React hooks for Umami Analytics.
 
-Plus a handful of things that are useful without being packages:
-[`docker-pg-backup`](https://github.com/danielgtmn/docker-pg-backup) (PostgreSQL
-backups to S3 with a REST API),
-[`go-redirect`](https://github.com/danielgtmn/go-redirect) (a 5 MB redirect
-container — it is what serves gietmanic.de),
-[`docker-cleanup`](https://github.com/danielgtmn/docker-cleanup) (tag retention
-for OCI registries), and
-[`domain-mcp`](https://github.com/danielgtmn/domain-mcp) (domain availability
-over MCP, RDAP first with a WHOIS fallback).
+### `$ ls ~/apps`
 
-## What I actually work with
+- [SAA & BPR Trainer](https://danielgtmn.com/en/projects/saa-trainer) — Exam prep for people working in emergency medical services.
+- [BillBiter](https://danielgtmn.com/en/projects/billbiter) — Capture receipts on-device and export them for bookkeeping. In development.
+- [Pombee](https://danielgtmn.com/en/projects/pombee) — A Pomodoro timer with Live Activities, widgets and iCloud sync.
+- [ZenSwipe](https://danielgtmn.com/en/projects/zenswipe) — Clean up your photo library one swipe at a time.
 
-**Languages** — TypeScript, Go, Swift, C#, Python
+### `$ tail -n 3 ~/blog.log`
 
-**Frontend** — React, Next.js, Astro, Tailwind
-
-**Backend** — .NET, NestJS, Node, PostgreSQL, Cosmos DB, Azure Service Bus
-
-**Infrastructure** — Docker, Terraform, Azure, Hetzner, Cloudflare
-
-## Elsewhere
-
-- **Email** — [hello@gietmanic.com](mailto:hello@gietmanic.com)
-- **Site** — [danielgtmn.com](https://danielgtmn.com)
-- **LinkedIn** — [danielgtmn](https://linkedin.com/in/danielgtmn)
+- [Running a private Docker registry with S3 storage](https://danielgtmn.com/en/blog/eigene-docker-registry-auf-s3)
+- [Cleaning up my GitHub repositories](https://danielgtmn.com/en/blog/github-repos-aufraeumen)
+- [Mounting a Hetzner Storage Box in Finder](https://danielgtmn.com/en/blog/hetzner-storage-box-im-finder)
