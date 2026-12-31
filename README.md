@@ -55,11 +55,11 @@ At [OwnLabs](https://ownlabs.dev/), I build open-source Go packages for apps you
 
 <!-- npm -->
 
-| npm package | Downloads (2026-11-30 – 2026-12-29) |
+| npm package | Downloads (2026-12-01 – 2026-12-30) |
 | --- | ---: |
-| [`@danielgtmn/umami-react`](https://www.npmjs.com/package/@danielgtmn/umami-react) | 4,047 |
+| [`@danielgtmn/umami-react`](https://www.npmjs.com/package/@danielgtmn/umami-react) | 4,015 |
 | [`@danielgtmn/finom-api-client`](https://www.npmjs.com/package/@danielgtmn/finom-api-client) | 121 |
-| [`@danielgtmn/react-star-rating`](https://www.npmjs.com/package/@danielgtmn/react-star-rating) | 57 |
+| [`@danielgtmn/react-star-rating`](https://www.npmjs.com/package/@danielgtmn/react-star-rating) | 56 |
 | [`@danielgtmn/react-cookiebot`](https://www.npmjs.com/package/@danielgtmn/react-cookiebot) | 41 |
 
 <!-- /npm -->
